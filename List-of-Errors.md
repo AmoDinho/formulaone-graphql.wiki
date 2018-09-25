@@ -1,0 +1,1 @@
+Error one: Anonymous Subscription must select only one top level field.
